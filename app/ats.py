@@ -1,4 +1,4 @@
-from app.gemini_client import generate_response
+from app.llm.gemini_client import generate_response
 
 
 def ats_analysis(resume_text, job_description):

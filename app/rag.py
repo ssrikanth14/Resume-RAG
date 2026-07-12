@@ -1,7 +1,7 @@
-from app.embeddings import generate_embeddings
-from app.vector_store import search_index
-from app.prompts import create_prompt
-from app.gemini_client import generate_response
+from app.core.embeddings import generate_embeddings
+from app.core.vector_store import search_index
+from app.llm.prompts import create_prompt
+from app.llm.gemini_client import generate_response
 
 
 def answer_question(question, index, chunks):

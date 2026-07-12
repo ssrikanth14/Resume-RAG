@@ -1,10 +1,10 @@
 import tempfile
 
-from app.parser import extract_text
-from app.preprocessing import clean_text
-from app.chunking import split_into_chunks
-from app.embeddings import generate_embeddings
-from app.vector_store import create_faiss_index
+from app.core.parser import extract_text
+from app.core.preprocessing import clean_text
+from app.core.chunking import split_into_chunks
+from app.core.embeddings import generate_embeddings
+from app.core.vector_store import create_faiss_index
 from app.rag import answer_question
 
 
