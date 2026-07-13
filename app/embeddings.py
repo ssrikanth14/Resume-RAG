@@ -1,8 +1,7 @@
 from sentence_transformers import SentenceTransformer
-
+from app.config import Config
 # Load the model only once
-model = SentenceTransformer("all-MiniLM-L6-v2")
-
+model = SentenceTransformer(Config.EMBEDDING_MODEL)
 
 def generate_embeddings(text_chunks):
     """

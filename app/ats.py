@@ -1,34 +1,40 @@
-from app.llm.gemini_client import generate_response
 
 
-def ats_analysis(resume_text, job_description):
+from app.gemini_client import generate_response
+
+
+def generate_ats_report(
+    score,
+    matched_skills,
+    missing_skills
+):
+    """
+    Generate an ATS analysis report.
+    """
 
     prompt = f"""
-You are an expert ATS Resume Analyzer.
+You are an experienced technical recruiter.
 
-Compare the following resume with the job description.
+A candidate has already been evaluated.
 
-Return:
+ATS Score:
+{score}%
 
-1. ATS Match Score (0-100)
+Matched Skills:
+{matched_skills}
 
-2. Matching Skills
+Missing Skills:
+{missing_skills}
 
-3. Missing Skills
+Generate a report with the following sections:
 
-4. Resume Strengths
+1. Overall Evaluation
+2. Candidate Strengths
+3. Areas for Improvement
+4. Suggestions to Improve the Resume
+5. Recommended Next Learning Steps
 
-5. Resume Weaknesses
-
-6. Suggestions to improve the resume.
-
-Resume:
-
-{resume_text}
-
-Job Description:
-
-{job_description}
+Keep the report concise, professional, and practical.
 """
 
     return generate_response(prompt)

@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+langchain
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pdfplumber
+python-dotenv
+numpy
+pandas
+scikit-learn
+torch
